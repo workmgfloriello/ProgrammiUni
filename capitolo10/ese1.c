@@ -1,4 +1,3 @@
-#include <stdio.h>
 #include "MedicalComputerization.h"
 
 int main(){
@@ -8,8 +7,9 @@ int main(){
     printData(&person);
     getYear(&person);
     getBMI(&person);
-    
-
+    getMaxCardioFrequenzy(&person);
+    getNormalCardioFrequenzy(&person);
+    printBMITable();
     return 0;
 }
 
